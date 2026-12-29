@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Task Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <h1>Employee Task Management System</h1>
+
+    <!-- Add Task Toggle Button -->
+    <div class="add-task-container">
+        <button type="button" id="toggleFormBtn">
+            + Add Task
+        </button>
+    </div>
+
+    <!-- Add New Task Form -->
+    <form id="taskForm" hidden>
+
+        <h2>Add New Task</h2>
+
+        <label for="employeeId">Employee ID:</label>
+        <input type="text" id="employeeId" placeholder="Enter Employee ID">
+
+        <label for="employeeName">Employee Name:</label>
+        <input type="text" id="employeeName" placeholder="Enter Employee Name">
+
+        <label for="taskDescription">Task Description:</label>
+        <textarea id="taskDescription" placeholder="Enter Task Description"></textarea>
+
+        <label for="priority">Priority:</label>
+        <select id="priority">
+            <option value="">Select Priority</option>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+        </select>
+
+        <button type="submit">Add Task</button>
+
+    </form>
+
+
+
+    <!-- Task Statistics -->
+    <h2>Task Statistics</h2>
+
+    <p>
+        Total Tasks:
+        <span id="totalTasks">0</span>
+    </p>
+
+    <p>
+        Completed Tasks:
+        <span id="completedTasks">0</span>
+    </p>
+
+
+    <!-- Task List Table -->
+    <h2>Task List</h2>
+
+    <table border="1" width="100%">
+
+        <thead>
+            <tr>
+                <th>Task ID</th>
+                <th>Employee Name</th>
+                <th>Task Description</th>
+                <th>Priority</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="taskTableBody">
+
+        </tbody>
+
+    </table>
+
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
